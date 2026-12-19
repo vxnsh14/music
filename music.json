@@ -1,9 +1,8 @@
 {
-  "Artist A - Song Zeher.mp3": {
+  "Pragya - Song Zeher.mp3": {
     "title": "Zeher",
-    "artist": "pragya",
-    "album": "My Album",
-    "cover": "Zeher.jpg",
-    "duration": 306,
-    "lyricsFile": "lyrics/song-one.lrc"
+    "artist": "Pragya",
+    "album": "Zeher",
+    "cover": "covers/Zeher.jpg",
+    "duration": 186,
   },
