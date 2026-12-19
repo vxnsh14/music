@@ -5,5 +5,14 @@
     "album": "Zeher",
     "cover": "Zeher/Zeher.jpg",
     "duration": 186
-  }
+  },
+
+  "Arijit Singh - Sanam Re.mp3": {
+    "title": "Sanam Re",
+    "artist": "Arijit Singh",
+    "album": "Sanam re",
+    "cover": "Sanam re/Sanam re.jpg",
+    "duration": 308
+  },
+
 }
